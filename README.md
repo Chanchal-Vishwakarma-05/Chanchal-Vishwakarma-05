@@ -1,16 +1,28 @@
-## Hi there 👋
+## Hi there, I'm Chanchal Vishwakarma 👋  
 
-<!--
-**Chanchal-Vishwakarma-05/Chanchal-Vishwakarma-05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring AI/ML Engineer | Python | Deep Learning | LSTM  
 
-Here are some ideas to get you started:
+I'm passionate about building intelligent systems and working on real-world machine learning problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👩‍💻 About Me
+- 🎓 B.Tech Student  
+- 🤖 Interested in AI, Machine Learning & Deep Learning  
+- 📊 Worked on Stock Price Prediction using LSTM  
+- 🌱 Currently learning advanced ML & DL  
+
+---
+
+### 🛠️ Tech Stack
+- **Languages:** Python, C  
+- **ML/DL:** Machine Learning, Deep Learning, LSTM  
+- **Tools:** NumPy, Pandas, Matplotlib, TensorFlow  
+
+---
+
+### 📫 Connect with me
+- 📧 Email: chanchalvishwakarma628@gmail.com  
+- 🌐 GitHub: https://github.com/Chanchal-Vishwakarma-05
+
+
